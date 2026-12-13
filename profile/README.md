@@ -8,7 +8,7 @@
 
 Files, photos, backups and your own apps — on a computer you own, without the terminal.
 
-[**Download**](https://github.com/ShellySoftware/shelly/releases/latest) · [App](https://github.com/ShellySoftware/shelly) · [SDK](https://github.com/ShellySoftware/shelly-sdk)
+[**Download**](https://github.com/ShellyStudio/shelly/releases/latest) · [App](https://github.com/ShellyStudio/shelly) · [SDK](https://github.com/ShellyStudio/shelly-sdk)
 
 <br>
 
@@ -33,7 +33,7 @@ Files, photos, backups and your own apps — on a computer you own, without the 
 
 | | |
 | --- | --- |
-| [**shelly**](https://github.com/ShellySoftware/shelly) | The desktop app for Windows, macOS and Linux — Tauri, React, TypeScript. Releases of the app and the server core live here. |
-| [**shelly-sdk**](https://github.com/ShellySoftware/shelly-sdk) | The SDK for projects that run on Shelly, in TypeScript (`@shelly/sdk`) and Python (`shelly`) — HTTP routes, SQLite, jobs, settings, files, devices and live updates. |
+| [**shelly**](https://github.com/ShellyStudio/shelly) | The desktop app for Windows, macOS and Linux — Tauri, React, TypeScript. Releases of the app and the server core live here. |
+| [**shelly-sdk**](https://github.com/ShellyStudio/shelly-sdk) | The SDK for projects that run on Shelly, in TypeScript (`@shelly/sdk`) and Python (`shelly`) — HTTP routes, SQLite, jobs, settings, files, devices and live updates. |
 
 <sub>The app and the SDK are MIT-licensed. The server core ships as signed builds under the Shelly Core License, free to use on your own computers.</sub>
